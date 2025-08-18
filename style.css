@@ -1,0 +1,224 @@
+*{
+    margin :0;
+    padding :0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+header{
+    background-color: #44877b;
+    color:white ;
+    padding: 10px;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav ul
+{
+    display : flex;
+    list-style: none;
+}
+nav ul li {
+    margin-left: 20px;
+}
+nav ul li a{
+    color: white;
+    text-decoration: none;
+}
+.hero{
+    height: 90vh;
+    background-color:black;
+    align-items: center;
+    /* justify-content:center; */
+    /* text-align: center; */
+    color: white;
+    display:flex;
+    padding: 200px;
+    
+}
+.hero-text h3{
+    /* align-items: center; */
+    /* color: #44877b; */
+    font-size: 30px;
+}
+
+.hero-text h1{
+    /* align-items: center; */
+    color: #44877b;
+    font-size: 50px;
+}
+.btn{
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 15px 0;
+    background-color:#44877b ;
+    color: white;
+    border-radius: 25px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 0 15px #00f6ff;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    background-color: #00d6df;
+    box-shadow: 0 0 25px #00f6ff ;
+}
+
+.image{
+    position: relative;
+}
+
+.image img{
+    width: 280px;
+    border-radius: 50%;
+    border: 10px solid #00f6ff;
+    box-shadow: 0 0 40px #00f6ff;
+    margin-left: 200px;
+}
+
+@media(max-width:768px){
+    .nav-links{
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+
+.i {
+    background-color: #333;
+    height: 100vh;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+.i h1{
+    font-size: 50px;
+}
+.i span{
+     margin-left: 10px;
+    color: #00d6df;
+}
+.i p{
+    max-width: 600px;
+    margin: 10px auto;
+    margin-top: 100px;
+}
+.girl{
+    background-color: black;
+    height: 100vh;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    flex-wrap: wrap;
+}
+.girl h1{
+    font-size: 50px;
+}
+.girl span{
+     margin-left: 10px;
+    color: #00d6df;
+}
+
+.card{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+   
+}
+.profile-card{
+    /* text-align: center;
+    margin-top: 10px;
+    position: relative;
+    box-shadow: 6px 6px 11px gray;
+    
+    color: #333;
+    justify-content:space-between;
+    margin-left: 40px;
+    margin-right: 40px; */
+    background-color: #333;
+    padding: 20px;
+    border-radius: 50px;
+    width: 280px;
+    text-align: center;
+    box-shadow: 0 0 10px;
+    transition: transform 0.3s ease;
+    /* flex: 1 1 300px;
+    max-width: 300px; */
+}
+.profile-card :hover{
+    transform: translateY(-5px);
+}
+.lap{
+    width: 200px;
+    border-radius: 30px;
+    margin-top: 15px;
+}
+
+@media(max-width:768px){
+    .card{
+        flex-direction: column;
+        align-items: center;
+        /* width: 10px;
+        height: 100px; */
+    }
+    .profile-card{
+        width: 30%;
+        height: 200px;
+    }
+    .lap{
+        width: 100px;
+    }
+    
+}
+.bot{
+    background-color: #333;
+    height: 100vh;
+    color: white;
+    padding: 40px 20px;
+}
+.bot h1{
+    font-size: 50px;
+     text-align: center;
+}
+.bot span{
+     margin-left: 10px;
+    color: #00d6df;
+}
+form label{
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+    color: bisque;
+}
+form input , form textarea{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 8px;
+
+}
+form textarea{
+    resize: vertical;
+}
+ button{
+    margin-top: 10px;
+    padding: 10px;
+    width: 100%;
+    background-color: #00f6ff;
+    border-radius: 4px;
+}
+button :hover{
+   background-color: #00d6df;
+    box-shadow: 0 0 25px #00f6ff ;
+
+
+}
